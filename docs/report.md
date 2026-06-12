@@ -2,7 +2,7 @@
 
 ФИО: Перфильева Арина Ивановна
 Группа: РПО1, курс 1
-Ссылка на GitHub: https://github.com/syrmaka
+Ссылка на GitHub: https://github.com/syrmaka/student-task-journal_Perfileva
 
 ## Выполненные коммиты
 1. init: add project description
